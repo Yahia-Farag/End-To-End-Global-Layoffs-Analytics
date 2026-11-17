@@ -4,16 +4,20 @@
 
 A professional, end-to-end data auditing, cleaning, and market intelligence project using **T-SQL (SQL Server)** and **Power BI** to investigate global corporate layoffs, industry trends, and venture funding impacts across 2020–2024.
 
+## 🔗 Live Interactive Dashboard
+
+[View the Live Dashboard Here](https://app.powerbi.com/view?r=eyJrIjoiODAwMjNkNDAtM2M5Ni00ZDMwLWE1MzItZDdjMGEwNDY5ZTVkIiwidCI6IjJiYjZlNWJjLWMxMDktNDdmYi05NDMzLWMxYzZmNGZhMzNmZiIsImMiOjl9)
+
 ---
 
 ## 📂 Repository Structure & Project Files
 
 This repository contains all necessary resources to run, review, and interact with the project:
 
-* 📊 **Interactive Power BI Report:** [`Layoff Analytics.pbix`](./Layoff%20Analytics.pbix) *(Download & open in Power BI Desktop for full interactivity)*
-* 📜 **SQL Cleaning Script:** [`Layoffs.sql`](./Layoffs.sql) *(T-SQL script for data auditing, missing value handling, deduplication, and data transformation)*
-* 📂 **Sample Dataset:** [`layoffs_data.csv`](./layoffs_data.csv) *(Representative 200-row sample of the global layoffs transactional dataset)*
-* 🖼️ **Executive Dashboard:** High-resolution preview screenshot included below.
+- 📊 **Interactive Power BI Report:** [`Layoff Analytics.pbix`](./Layoff%20Analytics.pbix) *(Download & open in Power BI Desktop for full interactivity)*
+- 📜 **SQL Cleaning Script:** [`Layoffs.sql`](./Layoffs.sql) *(T-SQL script for data auditing, missing value handling, deduplication, and data transformation)*
+- 📂 **Sample Dataset:** [`layoffs_data.csv`](./layoffs_data.csv) *(Representative 200-row sample of the global layoffs transactional dataset)*
+- 🖼️ **Executive Dashboard:** High-resolution preview screenshot included below.
 
 ---
 
@@ -42,12 +46,12 @@ Below is a high-resolution snapshot of the interactive **Power BI** executive da
 ---
 
 ## 🛠️ Tools & Technologies Used
-- **SQL Server (T-SQL):** 
+- **SQL Server (T-SQL):**
   - Data auditing & exploratory query design.
   - Handling missing data (`NULL` replacements) and string standardizations.
   - Removing duplicate records and validating data integrity using CTEs and window functions.
 - **Power Query:** Data shaping, type conversions, and missing value cleaning before visualization.
-- **Power BI Desktop:** 
+- **Power BI Desktop:**
   - **DAX (Data Analysis Expressions):** Implemented custom DAX measures for totals, percentage breakdowns, and conditional rankings.
   - **Data Modeling:** Established star-schema relationships and custom sort columns.
   - **UI/UX Design:** Dark/Light contrast cards, minimalist layout, custom color palettes, and Bing Map geographic integration.
