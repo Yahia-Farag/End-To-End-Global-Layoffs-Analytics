@@ -1,12 +1,12 @@
 # 📉 Global Layoffs Data Cleaning & Workforce Market Analytics
 
-> **📌 Note:** Due to GitHub file preview limits, the dataset file (`layoffs_data.csv`) included in this repository contains a representative sample of 200 rows to ensure seamless browser table preview.
+> **📌 Note:** Due to GitHub file preview limits, the dataset file (`Documentation/layoffs_data.csv`) included in this repository contains a representative sample of 200 rows to ensure seamless browser table preview.
 
 A professional, end-to-end data auditing, cleaning, and market intelligence project using **T-SQL (SQL Server)** and **Power BI** to investigate global corporate layoffs, industry trends, and venture funding impacts across 2020–2024.
 
 ## 🔗 Live Interactive Dashboard
 
-[View the Live Dashboard Here](https://app.powerbi.com/view?r=eyJrIjoiODAwMjNkNDAtM2M5Ni00ZDMwLWE1MzItZDdjMGEwNDY5ZTVkIiwidCI6IjJiYjZlNWJjLWMxMDktNDdmYi05NDMzLWMxYzZmNGZhMzNmZiIsImMiOjl9)
+[View Live Dashboard](https://app.powerbi.com/view?r=eyJrIjoiODAwMjNkNDAtM2M5Ni00ZDMwLWE1MzItZDdjMGEwNDY5ZTVkIiwidCI6IjJiYjZlNWJjLWMxMDktNDdmYi05NDMzLWMxYzZmNGZhMzNmZiIsImMiOjl9)
 
 ---
 
@@ -14,10 +14,10 @@ A professional, end-to-end data auditing, cleaning, and market intelligence proj
 
 This repository contains all necessary resources to run, review, and interact with the project:
 
-- 📊 **Interactive Power BI Report:** [`Layoff Analytics.pbix`](./Layoff%20Analytics.pbix) *(Download & open in Power BI Desktop for full interactivity)*
-- 📜 **SQL Cleaning Script:** [`Layoffs.sql`](./Layoffs.sql) *(T-SQL script for data auditing, missing value handling, deduplication, and data transformation)*
-- 📂 **Sample Dataset:** [`layoffs_data.csv`](./layoffs_data.csv) *(Representative 200-row sample of the global layoffs transactional dataset)*
-- 🖼️ **Executive Dashboard:** High-resolution preview screenshot included below.
+- 📊 **Interactive Power BI Report:** [`Layoff Analytics.pbix`](Documentation/Layoff%20Analytics.pbix) *(Download & open in Power BI Desktop for full interactivity)*
+- 📜 **SQL Cleaning Script:** [`Layoffs.sql`](SQL/Layoffs.sql) *(T-SQL script for data auditing, missing value handling, deduplication, and data transformation)*
+- 📂 **Sample Dataset:** [`layoffs_data.csv`](Documentation/layoffs_data.csv) *(Representative 200-row sample of the global layoffs transactional dataset)*
+- 🖼️ **Executive Dashboard:** High-resolution preview screenshot included in `Dashboard/` and displayed below.
 
 ---
 
@@ -41,7 +41,7 @@ Below is a high-resolution snapshot of the interactive **Power BI** executive da
 - **Core KPIs:** Total Laid Off (616K), Total Companies (2,238), Total Industries (31), and Total Countries (57).
 - **Interactive Time Slicers:** Year-by-year filtering (2020 through 2024) to isolate macroeconomic trends.
 
-![Layoff Analytics](./Layoff%20Analytics.png)
+![Layoff Analytics](Dashboard/Layoff%20Analytics.png)
 
 ---
 
@@ -61,6 +61,6 @@ Below is a high-resolution snapshot of the interactive **Power BI** executive da
 
 ## 🚀 How to Run & Use
 1. **Clone or Download:** Clone this repository to your local machine.
-2. **Database Setup:** Import the [`layoffs_data.csv`](./layoffs_data.csv) dataset into your SQL Server database.
-3. **Execute Cleaning Pipeline:** Run the [`Layoffs.sql`](./Layoffs.sql) script to audit and prepare the cleaned database tables.
-4. **Interactive Dashboard:** Download and open the [`Layoff Analytics.pbix`](./Layoff%20Analytics.pbix) file in **Power BI Desktop** to explore the interactive visual analytics and time-slicers.
+2. **Database Setup:** Import the [`layoffs_data.csv`](Documentation/layoffs_data.csv) dataset into your SQL Server database.
+3. **Execute Cleaning Pipeline:** Run the [`Layoffs.sql`](SQL/Layoffs.sql) script to audit and prepare the cleaned database tables.
+4. **Interactive Dashboard:** Download and open the [`Layoff Analytics.pbix`](Documentation/Layoff%20Analytics.pbix) file in **Power BI Desktop** to explore the interactive visual analytics and time-slicers.
